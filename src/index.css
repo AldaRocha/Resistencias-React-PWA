@@ -1,0 +1,78 @@
+:root{
+    background-color: black;
+    padding: 20px 30px;
+    min-height: 100vh;
+}
+
+.negro{
+    background-color: black;
+}
+
+.fondo{
+    background-color: white;
+    width: 100%;
+    padding: 20px 50px;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.titulo{
+    color: black;
+    text-align: center;
+    padding: 30px 0px;
+    border-radius: 1rem;
+    background-color: white;
+}
+
+.resistor-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.resistor-line {
+    width: 50px;
+    height: 3px;
+    background-color: #333;
+}
+
+.resistor-body {
+    width: 250px;
+    height: 60px;
+    border-radius: 30px;
+    border: 3px solid #333;
+    background-color: #F8F8DE;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 10px;
+    position: relative;
+}
+
+.resistor-band {
+    width: 12px;
+    height: 50px;
+    margin: 0 4px;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.resistor-band.tolerance-band {
+    margin-left: auto;
+    margin-right: 15px;
+}
+
+.band-select {
+    border: 1px solid #ced4da;
+    transition: all 0.2s ease-in-out;
+}
+
+.band-select:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
